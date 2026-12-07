@@ -1,4 +1,5 @@
 using System;
+using System.Threading;
 using System.Threading.Tasks;
 
 namespace Jaywapp.Common.Extensions
@@ -36,11 +37,16 @@ namespace Jaywapp.Common.Extensions
         /// <exception cref="TimeoutException">제한 시간을 초과한 경우 발생합니다.</exception>
         public static async Task<T> WithTimeout<T>(this Task<T> task, TimeSpan timeout)
         {
-            var delayTask = Task.Delay(timeout);
-            var completedTask = await Task.WhenAny(task, delayTask).ConfigureAwait(false);
+            using (var delayCancellation = new CancellationTokenSource())
+            {
+                var delayTask = Task.Delay(timeout, delayCancellation.Token);
+                var completedTask = await Task.WhenAny(task, delayTask).ConfigureAwait(false);
 
-            if (completedTask == delayTask)
-                throw new TimeoutException($"작업이 제한 시간 {timeout}을 초과했습니다.");
+                if (completedTask == delayTask)
+                    throw new TimeoutException($"작업이 제한 시간 {timeout}을 초과했습니다.");
+
+                delayCancellation.Cancel();
+            }
 
             return await task.ConfigureAwait(false);
         }
@@ -53,11 +59,16 @@ namespace Jaywapp.Common.Extensions
         /// <exception cref="TimeoutException">제한 시간을 초과한 경우 발생합니다.</exception>
         public static async Task WithTimeout(this Task task, TimeSpan timeout)
         {
-            var delayTask = Task.Delay(timeout);
-            var completedTask = await Task.WhenAny(task, delayTask).ConfigureAwait(false);
+            using (var delayCancellation = new CancellationTokenSource())
+            {
+                var delayTask = Task.Delay(timeout, delayCancellation.Token);
+                var completedTask = await Task.WhenAny(task, delayTask).ConfigureAwait(false);
 
-            if (completedTask == delayTask)
-                throw new TimeoutException($"작업이 제한 시간 {timeout}을 초과했습니다.");
+                if (completedTask == delayTask)
+                    throw new TimeoutException($"작업이 제한 시간 {timeout}을 초과했습니다.");
+
+                delayCancellation.Cancel();
+            }
 
             await task.ConfigureAwait(false);
         }
