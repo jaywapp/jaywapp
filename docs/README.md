@@ -22,3 +22,4 @@
 - [작업과 검증 상태](profile-overhaul-tasks.md)
 - [Bio·고정 저장소·메타데이터 적용안](profile-settings.md)
 - [이전 프로필 원문](archive/profile-before-20261106.md)
+- 성능 점검(2026-12-07): [분석](perf-review-20261207-analysis.md), [설계](perf-review-20261207-design.md), [작업](perf-review-20261207-tasks.md)
