@@ -23,3 +23,8 @@
 - [Bio·고정 저장소·메타데이터 적용안](profile-settings.md)
 - [이전 프로필 원문](archive/profile-before-20261106.md)
 - 성능 점검(2026-12-07): [분석](perf-review-20261207-analysis.md), [설계](perf-review-20261207-design.md), [작업](perf-review-20261207-tasks.md)
+
+## 프로필 파이프라인 디자인 (2026-12-10)
+
+- [분석](profile-pipeline-analysis.md) · [설계](profile-pipeline-design.md) · [작업](profile-pipeline-tasks.md)
+- [시안 5종 기록](ux-concepts/profile-pipeline/README.md)
