@@ -1,11 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="docs/assets/profile/pipeline-v1-mobile-light.svg#gh-light-mode-only" />
-    <img src="docs/assets/profile/pipeline-v1-light.svg#gh-light-mode-only" width="100%" alt="JAYWAPP / JUNYOUNG PARK — I build what builders need. Tools / Systems / AI." />
-  </picture>
-  <picture>
-    <source media="(max-width: 600px)" srcset="docs/assets/profile/pipeline-v1-mobile-dark.svg#gh-dark-mode-only" />
-    <img src="docs/assets/profile/pipeline-v1-dark.svg#gh-dark-mode-only" width="100%" alt="JAYWAPP / JUNYOUNG PARK — I build what builders need. Tools / Systems / AI." />
+    <source media="(max-width: 600px)" srcset="docs/assets/profile/pipeline-v1-mobile-auto.svg" />
+    <img src="docs/assets/profile/pipeline-v1-auto.svg" width="100%" alt="JAYWAPP / JUNYOUNG PARK — I build what builders need. Tools / Systems / AI." />
   </picture>
 </p>
 
@@ -13,10 +9,10 @@
 빌드와 배포를 자동화하고, 개발자가 쓰는 도구에 AI를 연결합니다.
 
 <p>
-  <a href="https://jaywapp.com/ko/"><img src="docs/assets/profile/link-portfolio-v2-light.svg#gh-light-mode-only" alt="Portfolio" width="144" height="44" /><img src="docs/assets/profile/link-portfolio-v2-dark.svg#gh-dark-mode-only" alt="Portfolio" width="144" height="44" /></a>
-  <a href="https://jaywapp.tistory.com/"><img src="docs/assets/profile/link-writing-v2-light.svg#gh-light-mode-only" alt="Writing" width="144" height="44" /><img src="docs/assets/profile/link-writing-v2-dark.svg#gh-dark-mode-only" alt="Writing" width="144" height="44" /></a>
-  <a href="https://www.linkedin.com/in/jaywapp16/"><img src="docs/assets/profile/link-linkedin-v2-light.svg#gh-light-mode-only" alt="LinkedIn" width="144" height="44" /><img src="docs/assets/profile/link-linkedin-v2-dark.svg#gh-dark-mode-only" alt="LinkedIn" width="144" height="44" /></a>
-  <a href="mailto:jaywapp16@gmail.com"><img src="docs/assets/profile/link-email-v2-light.svg#gh-light-mode-only" alt="Email" width="144" height="44" /><img src="docs/assets/profile/link-email-v2-dark.svg#gh-dark-mode-only" alt="Email" width="144" height="44" /></a>
+  <a href="https://jaywapp.com/ko/"><img src="docs/assets/profile/link-portfolio-v2-auto.svg" alt="Portfolio" width="144" height="44" /></a>
+  <a href="https://jaywapp.tistory.com/"><img src="docs/assets/profile/link-writing-v2-auto.svg" alt="Writing" width="144" height="44" /></a>
+  <a href="https://www.linkedin.com/in/jaywapp16/"><img src="docs/assets/profile/link-linkedin-v2-auto.svg" alt="LinkedIn" width="144" height="44" /></a>
+  <a href="mailto:jaywapp16@gmail.com"><img src="docs/assets/profile/link-email-v2-auto.svg" alt="Email" width="144" height="44" /></a>
 </p>
 
 | Stage | What ships |

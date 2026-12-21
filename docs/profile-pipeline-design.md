@@ -35,7 +35,7 @@
 
 ## 2026-12-21 · GitHub 테마에 맞춘 이미지 선택
 
-- GitHub가 현재 테마에 맞게 이미지를 숨기도록 `img`의 `src` 끝에 `#gh-light-mode-only` 또는 `#gh-dark-mode-only`를 붙인다. 이미지 파일은 바꾸지 않는다.
-- 배너의 두 `picture`는 각각 너비가 600px 이하일 때만 모바일 파일을 선택한다. 테마와 화면 너비를 독립적으로 처리한다.
-- 각 버튼은 링크 하나에 밝은 이미지와 어두운 이미지를 나란히 둔다. 링크 주소와 표시 크기를 유지한다.
-- 이 방식은 GitHub 전용이다. 두 이미지가 모두 다운로드될 수 있고, GitHub 스타일이 적용되지 않는 뷰어나 향후 지원 종료 시 두 버전이 함께 보일 수 있다. [관련 논의](https://github.com/orgs/community/discussions/210983)
+- GitHub 자동 모드에서 주간과 야간 테마를 모두 dark로 설정한 경우, 페이지 배경 및 이미지 요소의 CSS `color-scheme`은 dark였지만 기존 HTML `picture`는 light 리소스를 선택했다. URL 뒤에 `#gh-*-mode-only`를 붙이는 대안도 이 조건에서 두 세트를 모두 표시했다.
+- [외부 SVG의 상위 요소 색상 설정 상속](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)을 이용한다. `*-auto.svg` 파일마다 기존 경로와 색상을 유지하고 내부 미디어 쿼리로 다크 팔레트를 적용한다. CSS 변수의 기본값은 라이트 팔레트다.
+- README에서 배너는 화면 너비 600px 이하일 때 모바일 파일을 선택한다. 버튼마다 이미지 하나와 링크 하나를 사용한다. 색상과 화면 너비는 독립적으로 처리한다.
+- 기존 생성 스크립트가 밝은 버전과 어두운 버전에 더해 자동 버전 6개를 출력한다. 외부 SVG에 색상 설정을 전달하지 않는 뷰어에서는 기기 테마나 라이트 기본값이 적용될 수 있다.
