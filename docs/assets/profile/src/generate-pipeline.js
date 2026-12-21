@@ -1,5 +1,5 @@
 // Generates the "Pipeline" profile banner and link buttons in docs/assets/profile/.
-// Text is outlined to paths from JetBrains Mono (OFL), so GitHub renders it without loading fonts.
+// The heading and buttons are outlined to paths from JetBrains Mono (OFL), so GitHub renders it without loading fonts.
 //
 // Run from any folder that has the two packages installed:
 //   npm i opentype.js@1.3.4 @fontsource/jetbrains-mono
@@ -60,7 +60,7 @@ const wrap = (w, h, body, title) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${title}"><title>${title}</title>${body}</svg>\n`;
 const save = (name, svg) => fs.writeFileSync(path.join(OUT, name), svg);
 
-const TITLE = 'Jaywapp / Junyoung Park. I build what builders need. Tools, Systems, AI.';
+const TITLE = 'Jaywapp / Junyoung Park. I build what builders need. Developer Tools, Internal Platforms, AI &amp; Agents.';
 // GitHub's own light and dark palette, so the card sits inside the page.
 const GH = {
   light: { bg: '#ffffff', fg: '#1f2328', muted: '#59636e', border: '#d1d9e0', subtle: '#f6f8fa', green: '#1a7f37', okFill: '#1a7f37', amber: '#9a6700' },
@@ -78,19 +78,23 @@ const arrowNE = (x, y, s, color, sw) =>
 const check = (cx, cy, color) =>
   `<path d="M${r(cx - 4.4)} ${r(cy + 0.3)}l3 3.1l5.8 -6.6" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
 
+// Keep labels readable with a fixed advance even without a local developer font.
+function label(str, x, y, size, color, end = false) {
+  const escaped = str.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+  return `<text x="${x}" y="${y}" font-family="JetBrains Mono,Consolas,monospace" font-weight="${end ? 500 : 700}" font-size="${size}" text-anchor="${end ? 'end' : 'start'}" textLength="${r(str.length * size * 0.6)}" lengthAdjust="spacingAndGlyphs" fill="${color}">${escaped}</text>`;
+}
+
 const STAGES = [
-  { name: 'Tools', sub: 'internal tools', state: 'ok' },
-  { name: 'Systems', sub: 'build · infra', state: 'ok' },
-  { name: 'AI', sub: 'in progress', state: 'run' },
+  { name: 'Developer Tools', sub: 'C# · .NET' },
+  { name: 'Internal Platforms', sub: 'CI/CD' },
+  { name: 'AI & Agents', sub: 'active', active: true },
 ];
 
 function banner(t, mobile) {
   const c = GH[t];
-  const icon = (cx, cy, state) =>
-    state === 'ok'
-      ? `<circle cx="${r(cx)}" cy="${r(cy)}" r="10" fill="${c.okFill}"/>${check(cx, cy, '#ffffff')}`
-      : `<circle cx="${r(cx)}" cy="${r(cy)}" r="8.5" fill="none" stroke="${c.amber}" stroke-opacity="0.3" stroke-width="3"/>` +
-        `<path d="M${r(cx)} ${r(cy - 8.5)}A8.5 8.5 0 0 1 ${r(cx + 8.5)} ${r(cy)}" fill="none" stroke="${c.amber}" stroke-width="3" stroke-linecap="round"/>`;
+  const icon = (cx, cy, active) => active
+    ? `<circle cx="${cx}" cy="${cy}" r="10" fill="${c.green}" opacity="0.16"/><circle cx="${cx}" cy="${cy}" r="5" fill="${c.green}"/>`
+    : `<circle cx="${cx}" cy="${cy}" r="10" fill="${c.okFill}"/>${check(cx, cy, '#ffffff')}`;
   const header = (W, P, cy, size) => {
     const pw = measure(font.jb7, 'passing', size);
     return (
@@ -118,11 +122,11 @@ function banner(t, mobile) {
       const x = P + i * (sw + gap);
       if (i > 0) b += `<path d="M${r(x - gap)} ${sy + sh / 2}H${r(x)}" stroke="${c.border}" stroke-width="2"/>`;
       b += `<rect x="${r(x)}" y="${sy}" width="${r(sw)}" height="${sh}" rx="${sh / 2}" fill="${c.bg}" stroke="${c.border}"/>`;
-      b += icon(x + 23, sy + sh / 2, s.state);
-      b += tx(font.jb7, s.name, x + 44, sy + 28.5, 15, { fill: c.fg });
-      b += tx(font.jb5, s.sub, x + sw - 18, sy + 27.5, 11.5, { fill: s.state === 'run' ? c.amber : c.muted, anchor: 'end' });
+      b += icon(x + 23, sy + sh / 2, s.active);
+      b += label(s.name, x + 42, sy + 28, 13, c.fg);
+      b += label(s.sub, x + sw - 14, sy + 27, 11, s.active ? c.green : c.muted, true);
     });
-    b += tx(font.jb5, 'started 2017.03 · 2 stages passed · 1 running', P, 279, 11.5, { fill: c.muted });
+    b += label('since 2017.03 · AI & Developer Productivity Engineer', P, 279, 11.5, c.muted);
     return wrap(W, H, b, TITLE);
   }
 
@@ -141,11 +145,11 @@ function banner(t, mobile) {
     const y = sy + i * step;
     if (i > 0) b += `<path d="M${P + 21} ${y - (step - sh)}V${y}" stroke="${c.border}" stroke-width="2"/>`;
     b += `<rect x="${P}" y="${y}" width="${W - P * 2}" height="${sh}" rx="${sh / 2}" fill="${c.bg}" stroke="${c.border}"/>`;
-    b += icon(P + 21, y + sh / 2, s.state);
-    b += tx(font.jb7, s.name, P + 41, y + 25, 14, { fill: c.fg });
-    b += tx(font.jb5, s.sub, W - P - 16, y + 24.5, 11, { fill: s.state === 'run' ? c.amber : c.muted, anchor: 'end' });
+    b += icon(P + 21, y + sh / 2, s.active);
+    b += label(s.name, P + 41, y + 25, 14, c.fg);
+    b += label(s.sub, W - P - 16, y + 24, 12, s.active ? c.green : c.muted, true);
   });
-  b += tx(font.jb5, 'started 2017.03 · still running', P, 313, 11, { fill: c.muted });
+  b += label('AI & Developer Productivity Engineer', P, 313, 11, c.muted);
   return wrap(W, H, b, TITLE);
 }
 
