@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="101" viewBox="0 0 176 101" role="img" aria-label="AI Usage Dashboard — 모델별 토큰 사용량 비교">
+  <title>AI Usage Dashboard — 모델별 토큰 사용량 비교</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK KR", sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #151b23; stroke: #343d48 }
+      .heading { fill: #f0f6fc }
+      .muted { fill: #a3afbd }
+      .accent { fill: #79baff }
+      .line { stroke: #79baff }
+      .arrow { stroke: #919eac }
+    }
+  </style>
+  <rect class="panel" x=".6" y=".6" width="174.8" height="97.8" rx="11" fill="#f8fafc" stroke="#d6dee6" stroke-width="1.2"/>
+  <rect class="accent" x="13" y="11" width="28" height="28" rx="8" fill="#0969da" fill-opacity=".12"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="line" d="M3 3v16q0 2 2 2h16M8 16v-4m5 4V5m5 11V9" transform="translate(18 16) scale(.75)" stroke="#0969da" stroke-width="2"/>
+    <path class="arrow" d="M0 10 10 0M1 0h9v9" transform="translate(150 20)" stroke="#637382" stroke-width="1.7"/>
+  </g>
+  <text class="heading" x="13" y="61" fill="#18212b" font-weight="700" font-size="14" letter-spacing="-.3">AI Usage Dashboard</text>
+  <text class="muted" x="13" y="82" fill="#526170" font-size="12.6">모델별 토큰 사용량 비교</text>
+
+</svg>

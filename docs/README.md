@@ -32,3 +32,7 @@
 ## AI 엔지니어링 프로필 (2026-12-22)
 
 - [분석](ai-profile-analysis.md) · [설계](ai-profile-design.md) · [작업](ai-profile-tasks.md)
+
+## 프로필 링크 카드 (2026-12-22)
+
+- [분석](link-cards-analysis.md) · [설계](link-cards-design.md) · [작업](link-cards-tasks.md)
