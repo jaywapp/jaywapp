@@ -46,5 +46,5 @@ PCB 설계 규칙 검증 도구 개발 · SMT 제조 솔루션 설계 및 기술
 
 </details>
 
-`projects`&nbsp; [KeyMan](https://github.com/jaywapp/key-man) · [p4-harness](https://github.com/jaywapp/p4-harness) · [CC JSONL Monitor](https://github.com/jaywapp/cc-jsonl-monitor) · [Task Token Meter](https://github.com/jaywapp/task-token-meter) · [경충FC MCP](https://github.com/jaywapp/gyungchung-mcp) · [jaywapp-libs](https://github.com/jaywapp/jaywapp-libs)<br>
+`projects`&nbsp; [KeyMan](https://github.com/jaywapp/key-man) · [p4-harness](https://github.com/jaywapp/p4-harness) · [CC JSONL Monitor](https://github.com/jaywapp/cc-jsonl-monitor) · [경충FC MCP](https://github.com/jaywapp/gyungchung-mcp) · [Task Token Meter](https://github.com/jaywapp/task-token-meter) · [jaywapp-libs](https://github.com/jaywapp/jaywapp-libs)<br>
 `sites`&nbsp; [Marvelog](https://marvelog.kr/) · [Gyungchung FC](https://gyungchung.vercel.app) · [Project archive](https://github.com/jaywapp/projects)
