@@ -28,3 +28,7 @@
 
 - [분석](profile-pipeline-analysis.md) · [설계](profile-pipeline-design.md) · [작업](profile-pipeline-tasks.md)
 - [시안 5종 기록](ux-concepts/profile-pipeline/README.md)
+
+## AI 엔지니어링 프로필 (2026-12-22)
+
+- [분석](ai-profile-analysis.md) · [설계](ai-profile-design.md) · [작업](ai-profile-tasks.md)
