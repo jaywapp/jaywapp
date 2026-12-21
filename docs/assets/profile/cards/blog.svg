@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="88" viewBox="0 0 412 88" role="img" aria-label="블로그 — 개발 경험과 기록">
+  <title>블로그 — 개발 경험과 기록</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK KR", sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #151b23; stroke: #343d48 }
+      .heading { fill: #f0f6fc }
+      .muted { fill: #a3afbd }
+      .accent { fill: #5ed6dd }
+      .line { stroke: #5ed6dd }
+      .arrow { stroke: #919eac }
+    }
+  </style>
+  <rect class="panel" x=".6" y=".6" width="410.8" height="84.8" rx="13" fill="#f8fafc" stroke="#d6dee6" stroke-width="1.2"/>
+  <rect class="accent" x="18" y="21" width="44" height="44" rx="12" fill="#087482" fill-opacity=".12"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="line" d="M15 5l4 4m-16 12 5-1L21 7q1-1 0-2l-2-2q-1-1-2 0L4 16ZM4 16l4 4M14 21h7" transform="translate(28 31)" stroke="#087482" stroke-width="1.8"/>
+    <path class="arrow" d="M0 10 10 0M1 0h9v9" transform="translate(380 23)" stroke="#637382" stroke-width="1.7"/>
+  </g>
+  <text class="heading" x="77" y="37" fill="#18212b" font-weight="700" font-size="17.5" letter-spacing="-.3">블로그</text>
+  <text class="muted" x="77" y="61" fill="#526170" font-size="14.5">개발 경험과 기록</text>
+
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="101" viewBox="0 0 176 101" role="img" aria-label="기술 위키 — AI 활용과 기술 노트">
+  <title>기술 위키 — AI 활용과 기술 노트</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK KR", sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #151b23; stroke: #343d48 }
+      .heading { fill: #f0f6fc }
+      .muted { fill: #a3afbd }
+      .accent { fill: #5ed6dd }
+      .line { stroke: #5ed6dd }
+      .arrow { stroke: #919eac }
+    }
+  </style>
+  <rect class="panel" x=".6" y=".6" width="174.8" height="97.8" rx="11" fill="#f8fafc" stroke="#d6dee6" stroke-width="1.2"/>
+  <rect class="accent" x="13" y="11" width="28" height="28" rx="8" fill="#087482" fill-opacity=".12"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="line" d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9q2-.5 4 .4M15 9.4q2-.9 4-.4" transform="translate(18 16) scale(.75)" stroke="#087482" stroke-width="2"/>
+    <path class="arrow" d="M0 10 10 0M1 0h9v9" transform="translate(150 20)" stroke="#637382" stroke-width="1.7"/>
+  </g>
+  <text class="heading" x="13" y="61" fill="#18212b" font-weight="700" font-size="15.5" letter-spacing="-.3">기술 위키</text>
+  <text class="muted" x="13" y="82" fill="#526170" font-size="12.6">AI 활용과 기술 노트</text>
+
+</svg>

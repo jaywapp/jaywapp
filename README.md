@@ -44,8 +44,40 @@ PCB 설계 규칙 검증 도구 개발 · SMT 제조 솔루션 설계 및 기술
 
 </details>
 
-`agents`&nbsp; [p4-harness](https://github.com/jaywapp/p4-harness) · [경충FC MCP](https://github.com/jaywapp/gyungchung-mcp) · [TimeTree MCP (fork)](https://github.com/jaywapp/TimeTree-MCP) · [AI Debate](https://github.com/jaywapp/ai-debate)<br>
-`tools`&nbsp; [CC JSONL Monitor](https://github.com/jaywapp/cc-jsonl-monitor) · [AI Usage Dashboard](https://github.com/jaywapp/AiUsageWidget) · [Task Token Meter](https://github.com/jaywapp/task-token-meter) · [KeyMan](https://github.com/jaywapp/key-man)<br>
-`projects`&nbsp; [UnrealEditorBridge](https://github.com/jaywapp/UnrealEditorBridge) · [jaywapp-libs](https://github.com/jaywapp/jaywapp-libs)<br>
-`sites`&nbsp; [Marvelog](https://marvelog.kr/) · [Gyungchung FC](https://gyungchung.vercel.app) · [K리그 이적현황](https://k-league-transfers.kr/) · [축의함](https://blessbox.vercel.app/) · [동네화폐 지도](https://gift-certificate-map.vercel.app/) · [Project archive](https://github.com/jaywapp/projects)<br>
-`writing`&nbsp; [블로그](https://jaywapp.tistory.com/) · [기술 위키](https://jaywapp-wiki.vercel.app/)
+<!-- profile-cards:start -->
+
+#### AI & Agents
+
+<p>
+  <a href="https://github.com/jaywapp/p4-harness"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/p4-harness-compact.svg" /><img width="49%" src="docs/assets/profile/cards/p4-harness.svg" alt="p4-harness — Perforce 작업 인계와 검증" /></picture></a> <a href="https://github.com/jaywapp/gyungchung-mcp"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/gc-mcp-compact.svg" /><img width="49%" src="docs/assets/profile/cards/gc-mcp.svg" alt="경충FC MCP — 운영진 승인형 AI 연동" /></picture></a><br>
+  <a href="https://github.com/jaywapp/TimeTree-MCP"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/timetree-compact.svg" /><img width="49%" src="docs/assets/profile/cards/timetree.svg" alt="TimeTree MCP (fork) — 일정 조회와 관리" /></picture></a> <a href="https://github.com/jaywapp/ai-debate"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/debate-compact.svg" /><img width="49%" src="docs/assets/profile/cards/debate.svg" alt="AI Debate — Claude·Codex 토론 기록" /></picture></a>
+</p>
+
+#### Developer Tools
+
+<p>
+  <a href="https://github.com/jaywapp/cc-jsonl-monitor"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/jsonl-compact.svg" /><img width="49%" src="docs/assets/profile/cards/jsonl.svg" alt="CC JSONL Monitor — Claude Code 로그 뷰어" /></picture></a> <a href="https://github.com/jaywapp/AiUsageWidget"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/usage-compact.svg" /><img width="49%" src="docs/assets/profile/cards/usage.svg" alt="AI Usage Dashboard — 모델별 토큰 사용량 비교" /></picture></a><br>
+  <a href="https://github.com/jaywapp/task-token-meter"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/meter-compact.svg" /><img width="49%" src="docs/assets/profile/cards/meter.svg" alt="Task Token Meter — 작업별 토큰 사용량 측정" /></picture></a> <a href="https://github.com/jaywapp/key-man"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/keyman-compact.svg" /><img width="49%" src="docs/assets/profile/cards/keyman.svg" alt="KeyMan — 로컬 API 키·토큰 보관함" /></picture></a>
+</p>
+
+#### Projects
+
+<p>
+  <a href="https://github.com/jaywapp/UnrealEditorBridge"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/bridge-compact.svg" /><img width="49%" src="docs/assets/profile/cards/bridge.svg" alt="UnrealEditorBridge — UE5와 .NET 실시간 연동" /></picture></a> <a href="https://github.com/jaywapp/jaywapp-libs"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/libs-compact.svg" /><img width="49%" src="docs/assets/profile/cards/libs.svg" alt="jaywapp-libs — C# 공용 라이브러리 모음" /></picture></a>
+</p>
+
+#### Sites
+
+<p>
+  <a href="https://marvelog.kr/"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/marvelog-compact.svg" /><img width="49%" src="docs/assets/profile/cards/marvelog.svg" alt="Marvelog — 마블 시리즈 감상 기록" /></picture></a> <a href="https://gyungchung.vercel.app"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/gc-compact.svg" /><img width="49%" src="docs/assets/profile/cards/gc.svg" alt="Gyungchung FC — 축구팀 일정과 운영" /></picture></a><br>
+  <a href="https://k-league-transfers.kr/"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/kleague-compact.svg" /><img width="49%" src="docs/assets/profile/cards/kleague.svg" alt="K리그 이적현황 — 구단별 영입과 방출" /></picture></a> <a href="https://blessbox.vercel.app/"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/blessbox-compact.svg" /><img width="49%" src="docs/assets/profile/cards/blessbox.svg" alt="축의함 — 축의금과 예식 비용 계산" /></picture></a><br>
+  <a href="https://gift-certificate-map.vercel.app/"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/map-compact.svg" /><img width="49%" src="docs/assets/profile/cards/map.svg" alt="동네화폐 지도 — 성남사랑상품권 가맹점" /></picture></a> <a href="https://github.com/jaywapp/projects"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/archive-compact.svg" /><img width="49%" src="docs/assets/profile/cards/archive.svg" alt="Project archive — 전체 프로젝트 모음" /></picture></a>
+</p>
+
+#### Writing
+
+<p>
+  <a href="https://jaywapp.tistory.com/"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/blog-compact.svg" /><img width="49%" src="docs/assets/profile/cards/blog.svg" alt="블로그 — 개발 경험과 기록" /></picture></a> <a href="https://jaywapp-wiki.vercel.app/"><picture><source media="(max-width: 960px)" srcset="docs/assets/profile/cards/wiki-compact.svg" /><img width="49%" src="docs/assets/profile/cards/wiki.svg" alt="기술 위키 — AI 활용과 기술 노트" /></picture></a>
+</p>
+
+<!-- profile-cards:end -->
