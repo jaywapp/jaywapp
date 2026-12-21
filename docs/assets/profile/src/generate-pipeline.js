@@ -67,6 +67,12 @@ const GH = {
   dark: { bg: '#0d1117', fg: '#f0f6fc', muted: '#9198a1', border: '#3d444d', subtle: '#151b23', green: '#3fb950', okFill: '#238636', amber: '#d29922' },
 };
 
+// An embedded SVG inherits the page's color-scheme, even when the OS theme differs.
+const palette = Object.keys(GH.light);
+GH.auto = Object.fromEntries(palette.map(k => [k, `var(--${k},${GH.light[k]})`]));
+const darkColors = palette.map(k => `--${k}:${GH.dark[k]}`).join(';');
+const themeStyle = `<style>@media (prefers-color-scheme: dark){:root{${darkColors}}}</style>`;
+
 const arrowNE = (x, y, s, color, sw) =>
   `<path d="M${r(x)} ${r(y + s)}L${r(x + s)} ${r(y)}M${r(x + s * 0.3)} ${r(y)}H${r(x + s)}V${r(y + s * 0.7)}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const check = (cx, cy, color) =>
@@ -154,9 +160,10 @@ function button(t, label) {
     tx(font.jb7, s, x0, 27, 13.5, { fill: c.fg }) + arrowNE(x0 + tw + 7, 17.5, 8, c.green, 1.8), label);
 }
 
-for (const t of ['light', 'dark']) {
-  save(`pipeline-v1-${t}.svg`, banner(t, false));
-  save(`pipeline-v1-mobile-${t}.svg`, banner(t, true));
-  for (const l of ['Portfolio', 'Writing', 'LinkedIn', 'Email']) save(`link-${l.toLowerCase()}-v2-${t}.svg`, button(t, l));
+for (const t of ['light', 'dark', 'auto']) {
+  const emit = (file, svg) => save(file, t === 'auto' ? svg.replace('</title>', '</title>' + themeStyle) : svg);
+  emit(`pipeline-v1-${t}.svg`, banner(t, false));
+  emit(`pipeline-v1-mobile-${t}.svg`, banner(t, true));
+  for (const l of ['Portfolio', 'Writing', 'LinkedIn', 'Email']) emit(`link-${l.toLowerCase()}-v2-${t}.svg`, button(t, l));
 }
 console.log('done');

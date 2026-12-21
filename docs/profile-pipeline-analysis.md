@@ -9,3 +9,7 @@
 - 정적 Markdown·SVG만 쓰므로 Vercel·Supabase는 해당 없다.
 - `impeccable`, `design-taste-frontend` 스킬은 이 작업 환경에 설치돼 있지 않아 적용하지 못했다.
 - 완료 기준: 라이트·다크, 데스크톱·모바일(600px 이하) 네 조합에서 맞는 이미지가 선택되고 가로 넘침이 없다. README의 상대 경로가 모두 존재한다.
+
+## 2026-12-21 · 테마 불일치
+
+GitHub 다크 프로필에서 본문과 표는 어둡지만 배너와 링크 버튼 4개는 밝게 표시됐다. 기존 README는 브라우저의 색상 설정으로 이미지를 선택했다. [관련 재현 보고](https://github.com/orgs/community/discussions/210469)도 있다. 계정과 브라우저 설정이 달라도 GitHub 화면에 맞는 이미지 한 세트만 표시하고 기존 문구, 링크, 600px 분기와 SVG는 유지한다.
