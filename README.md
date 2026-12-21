@@ -44,4 +44,6 @@ PCB 설계 규칙 검증 도구 개발 · SMT 제조 솔루션 설계 및 기술
 </details>
 
 `projects`&nbsp; [KeyMan](https://github.com/jaywapp/key-man) · [p4-harness](https://github.com/jaywapp/p4-harness) · [CC JSONL Monitor](https://github.com/jaywapp/cc-jsonl-monitor) · [경충FC MCP](https://github.com/jaywapp/gyungchung-mcp) · [Task Token Meter](https://github.com/jaywapp/task-token-meter) · [jaywapp-libs](https://github.com/jaywapp/jaywapp-libs)<br>
-`sites`&nbsp; [Marvelog](https://marvelog.kr/) · [Gyungchung FC](https://gyungchung.vercel.app) · [K리그 이적현황](https://k-league-transfers.kr/) · [축의함](https://blessbox.vercel.app/) · [Project archive](https://github.com/jaywapp/projects)
+`tools`&nbsp; [AI Usage Dashboard](https://github.com/jaywapp/AiUsageWidget) · [UnrealEditorBridge](https://github.com/jaywapp/UnrealEditorBridge) · [TimeTree MCP (fork)](https://github.com/jaywapp/TimeTree-MCP)<br>
+`sites`&nbsp; [Marvelog](https://marvelog.kr/) · [Gyungchung FC](https://gyungchung.vercel.app) · [K리그 이적현황](https://k-league-transfers.kr/) · [축의함](https://blessbox.vercel.app/) · [동네화폐 지도](https://gift-certificate-map.vercel.app/) · [Project archive](https://github.com/jaywapp/projects)<br>
+`writing`&nbsp; [블로그](https://jaywapp.tistory.com/) · [기술 위키](https://jaywapp-wiki.vercel.app/)
